@@ -1,18 +1,22 @@
 {
   "keys": {
     "david-lisnard|7j|up": {
-      "streak": 5,
-      "seen_t": 1795895923,
+      "streak": 6,
+      "seen_t": 1795914522,
       "alert_t": 1795867689,
       "alert_price": 0.2685
     },
     "francois-hollande|24h|up": {
-      "streak": 1,
-      "seen_t": 1795895925
+      "streak": 2,
+      "seen_t": 1795914524,
+      "alert_t": 1795914601,
+      "alert_price": 0.0605
     },
     "francois-hollande|7j|up": {
-      "streak": 1,
-      "seen_t": 1795895925
+      "streak": 2,
+      "seen_t": 1795914524,
+      "alert_t": 1795914601,
+      "alert_price": 0.0605
     }
   }
 }
