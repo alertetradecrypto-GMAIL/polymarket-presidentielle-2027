@@ -1,16 +1,8 @@
 {
   "keys": {
-    "francois-hollande|24h|up": {
-      "streak": 4,
-      "seen_t": 1795972330,
-      "alert_t": 1795972365,
-      "alert_price": 0.072
-    },
-    "francois-hollande|7j|up": {
-      "streak": 4,
-      "seen_t": 1795972330,
-      "alert_t": 1795972365,
-      "alert_price": 0.072
+    "francois-hollande|24h|down": {
+      "streak": 1,
+      "seen_t": 1795993221
     }
   }
 }
