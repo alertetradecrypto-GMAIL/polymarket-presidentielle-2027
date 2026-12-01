@@ -1,11 +1,11 @@
 {
-  "day": "2026-11-30",
-  "count": 1,
+  "day": "2026-12-01",
+  "count": 2,
   "last": {
     "edouard-philippe|down": 1795836383,
     "christine-lagarde|down": 1795814500,
     "dominique-de-villepin|down": 1795567378,
-    "francois-hollande|up": 1795972389,
+    "francois-hollande|up": 1796105320,
     "david-lisnard|up": 1795867726,
     "edouard-philippe|up": 1795748573
   }

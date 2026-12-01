@@ -1,8 +1,14 @@
 {
   "keys": {
     "francois-hollande|7j|up": {
+      "streak": 2,
+      "seen_t": 1796105243,
+      "alert_t": 1796105297,
+      "alert_price": 0.0615
+    },
+    "dominique-de-villepin|24h|up": {
       "streak": 1,
-      "seen_t": 1796051715
+      "seen_t": 1796105243
     }
   }
 }
