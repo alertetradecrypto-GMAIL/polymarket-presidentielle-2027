@@ -1,20 +1,18 @@
 {
   "keys": {
-    "david-lisnard|24h|up": {
-      "streak": 1,
-      "seen_t": 1796178074
-    },
-    "dominique-de-villepin|24h|down": {
-      "streak": 1,
-      "seen_t": 1796178074
-    },
-    "christine-lagarde|24h|down": {
-      "streak": 1,
-      "seen_t": 1796178073
-    },
     "christine-lagarde|7j|down": {
+      "streak": 2,
+      "seen_t": 1796259041,
+      "alert_t": 1796259059,
+      "alert_price": 0.0055
+    },
+    "edouard-philippe|24h|down": {
       "streak": 1,
-      "seen_t": 1796178073
+      "seen_t": 1796259041
+    },
+    "edouard-philippe|7j|down": {
+      "streak": 1,
+      "seen_t": 1796259041
     }
   }
 }
