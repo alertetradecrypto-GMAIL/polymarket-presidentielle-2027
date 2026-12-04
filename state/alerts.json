@@ -1,18 +1,16 @@
 {
   "keys": {
     "christine-lagarde|7j|down": {
-      "streak": 2,
-      "seen_t": 1796259041,
+      "streak": 3,
+      "seen_t": 1796348537,
       "alert_t": 1796259059,
       "alert_price": 0.0055
     },
-    "edouard-philippe|24h|down": {
-      "streak": 1,
-      "seen_t": 1796259041
-    },
     "edouard-philippe|7j|down": {
-      "streak": 1,
-      "seen_t": 1796259041
+      "streak": 2,
+      "seen_t": 1796348518,
+      "alert_t": 1796348549,
+      "alert_price": 0.0195
     }
   }
 }
