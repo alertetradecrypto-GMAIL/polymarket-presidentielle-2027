@@ -1,10 +1,18 @@
 {
   "keys": {
     "christine-lagarde|7j|down": {
-      "streak": 7,
-      "seen_t": 1796471638,
+      "streak": 8,
+      "seen_t": 1796500208,
       "alert_t": 1796259059,
       "alert_price": 0.0055
+    },
+    "david-lisnard|24h|up": {
+      "streak": 1,
+      "seen_t": 1796500208
+    },
+    "david-lisnard|7j|up": {
+      "streak": 1,
+      "seen_t": 1796500208
     }
   }
 }
