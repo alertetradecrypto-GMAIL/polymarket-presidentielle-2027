@@ -1,22 +1,24 @@
 {
   "keys": {
-    "christine-lagarde|7j|down": {
-      "streak": 15,
-      "seen_t": 1796710870,
-      "alert_t": 1796259059,
-      "alert_price": 0.0055
-    },
     "david-lisnard|7j|up": {
-      "streak": 8,
-      "seen_t": 1796710810,
+      "streak": 9,
+      "seen_t": 1796756109,
       "alert_t": 1796710886,
       "alert_price": 0.3705
     },
     "edouard-philippe|7j|down": {
-      "streak": 4,
-      "seen_t": 1796710810,
+      "streak": 5,
+      "seen_t": 1796756109,
       "alert_t": 1796623148,
       "alert_price": 0.018
+    },
+    "jean-luc-melenchon|24h|down": {
+      "streak": 1,
+      "seen_t": 1796756110
+    },
+    "francois-hollande|24h|down": {
+      "streak": 1,
+      "seen_t": 1796756110
     }
   }
 }
