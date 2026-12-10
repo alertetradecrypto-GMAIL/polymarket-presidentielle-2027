@@ -1,16 +1,11 @@
 {
   "published": [
-    "marine-le-pen",
-    "david-lisnard",
-    "jean-luc-melenchon",
-    "francois-hollande"
-  ],
-  "t": 1796520448,
-  "cand": [
     "david-lisnard",
     "marine-le-pen",
     "jean-luc-melenchon",
     "francois-hollande"
   ],
-  "seen": 1
+  "t": 1796887227,
+  "cand": null,
+  "seen": 0
 }
